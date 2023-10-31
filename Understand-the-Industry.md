@@ -63,6 +63,7 @@ With a payment gateway, the gateway captures the transaction data from the merch
 #### 3 - Explain what chargebacks are, how they differ from cancellations and what is their connection with fraud in the acquiring world.
 
 **Chargebacks:** A chargeback occurs when a cardholder disputes a transaction, leading the issuing bank to reverse the transaction. This means the amount paid is returned to the cardholder, and the merchant loses both the sales amount and the product or service. Reasons for chargebacks can include unauthorized transactions, dissatisfaction with the product/service, or the product not being received.
+
 **Cancellations:** This refers to a merchant or customer decision to cancel a transaction or order. It's a straightforward process where funds are returned without a formal dispute process.
 
 Chargebacks are closely related to fraud in the acquiring world. Unauthorized transactions due to lost/stolen cards or data breaches can lead to chargebacks. When merchants have high chargeback rates, acquirers may see them as high-risk and may impose additional fees or even terminate their services. It's essential for merchants to employ fraud detection and prevention measures to minimize chargebacks and maintain a good standing with their acquirer.
