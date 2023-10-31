@@ -1,0 +1,3 @@
+#### 1 - Explain the money flow and the information flow in the acquirer market and the role of the main players.
+#### 2 - Explain the difference between acquirer, sub-acquirer and payment gateway and how the flow explained in question 1 changes for these players.
+#### 3 - Explain what chargebacks are, how they differ from cancellations and what is their connection with fraud in the acquiring world.
