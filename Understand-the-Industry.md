@@ -60,6 +60,8 @@ The flow changes slightly with these players:
 With a sub-acquirer, the money and information flow is almost the same, but there's an additional step where the sub-acquirer sends the transaction details to the main acquirer before it goes to the card network.
 With a payment gateway, the gateway captures the transaction data from the merchant's website or application and sends it to the acquirer (or sub-acquirer). The rest of the flow remains the same.
 
+***
+
 #### 3 - Explain what chargebacks are, how they differ from cancellations and what is their connection with fraud in the acquiring world.
 
 **Chargebacks:** A chargeback occurs when a cardholder disputes a transaction, leading the issuing bank to reverse the transaction. This means the amount paid is returned to the cardholder, and the merchant loses both the sales amount and the product or service. Reasons for chargebacks can include unauthorized transactions, dissatisfaction with the product/service, or the product not being received.
