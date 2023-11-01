@@ -3,7 +3,7 @@
 - Ruby 3.2.0
 - Node 20.9.0
 
-## Initial setup 🚀
+## Initial setup
 
 Clone the repo and install dependencies!
 
