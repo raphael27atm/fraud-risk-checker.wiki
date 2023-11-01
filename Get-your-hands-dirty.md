@@ -92,9 +92,15 @@ end
 #### 2 - In addition to the spreadsheet data, what other data would you look at to try to find patterns of possible frauds?
 
 `IP Address:` Understanding where transactions originate can help identify suspicious activities. For example, if a US-based card makes a purchase from a server in another country, it might be worth investigating.
+
 `Billing/Shipping Address Mismatch:` A significant discrepancy between billing and shipping addresses can be a red flag.
+
 `Failed Login Attempts:` Multiple failed login attempts followed by a successful one can be a sign of account takeover attempts.
-Changes in Personal Details: Frequent changes to account information, especially if followed by a transaction, can be suspicious.
+
+`Changes in Personal Details:` Frequent changes to account information, especially if followed by a transaction, can be suspicious.
+
 `User-Agent:` The type of browser, OS, and device used can provide insights. For instance, outdated software might be a red flag.
+
 `MAC Address:` If available, it can help identify unique devices.
+
 `Cookies and Session Data:` Helps in identifying repeat devices or if someone is using incognito modes excessively.
