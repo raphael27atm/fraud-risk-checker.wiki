@@ -42,7 +42,6 @@ cd fraud-risk-checker
 
     rails db:drop db:create db:migrate db:seed
     rails c
-      Redis.new(url: ENV['HOST_REDIS']).keys
       exit
 
     ./devops/rails/server.sh
