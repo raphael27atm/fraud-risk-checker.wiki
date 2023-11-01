@@ -2,6 +2,7 @@ Using [this csv](https://github.com/raphael27atm/fraud-risk-checker/blob/main/db
 
 #### 1 - Analyze the data provided and present your conclusions (consider that all transactions are made using a mobile device).
 
+```ruby
 Totals:
 Total number of transactions: 3199
 Total cards with chargebacks: 274
@@ -20,6 +21,7 @@ User 7725: 7 chargebacks
 User 21768: 6 chargebacks
 User 17929: 6 chargebacks
 User 99396: 5 chargebacks
+``` 
 
 Based on the provided numbers, here are some conclusions and insights that can be derived:
 
