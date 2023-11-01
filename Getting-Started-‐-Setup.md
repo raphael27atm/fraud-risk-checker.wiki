@@ -13,6 +13,8 @@ $ git clone https://github.com/raphael27atm/fraud-risk-checker && cd fraud-risk-
 
 or use docker :)
 
+### Setup docker
+
 ```bash
 cd fraud-risk-checker
   sh devops/chmod.sh
@@ -47,4 +49,32 @@ cd fraud-risk-checker
     exit
   ./devops/docker_compose/down.sh
   exit
+```
+
+### Endpoint
+
+```bash
+curl --request POST \
+  --url http://localhost:3000/api/v1/fraud/check_transaction \
+  --header 'Authorization: Bearer TOKEN' \
+  --header 'Content-Type: application/json' \
+  --data '{
+ "transaction_id": 2342357 ,
+ "merchant_id": 29744 ,
+ "user_id": 97051 ,
+ "card_number": "464296******3991" ,
+ "transaction_date": "2019-11-31T23:16:32.812632" ,
+ "transaction_amount": 373 ,
+ "device_id": 285475 
+}
+'
+```
+
+
+### Response
+```bash
+{
+  "transaction_id": 2342357,
+  "recommendation": "deny | approve"
+}
 ```
